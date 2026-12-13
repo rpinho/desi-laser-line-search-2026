@@ -1,0 +1,25 @@
+{
+ "n_targets": 80,
+ "n_matched": 75,
+ "bright": {
+  "n": 49,
+  "spectraltype": {
+   "F": 19,
+   "G": 16,
+   "K": 11,
+   "B": 1,
+   "unknown": 1,
+   "M": 1
+  },
+  "teff_median": 5732.88315,
+  "n_teff": 38,
+  "bp_rp_median": 0.86034584,
+  "n_bp_rp": 49,
+  "n_ruwe_gt1p4": 4,
+  "n_ruwe": 48,
+  "n_variable": 1,
+  "n_espels_class": 0
+ },
+ "all_n_variable": 2,
+ "all_n_espels_class": 0
+}

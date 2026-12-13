@@ -1,0 +1,15 @@
+.venv/
+data/raw/
+*.fits
+*.fits.gz
+__pycache__/
+results/exp/
+logs/
+*.parquet
+results_s2lit/neg_survivors_*.csv
+results_s2lit/tgt_survivors_*.csv
+results_s2lit/final_tgt.csv
+results/exp/
+README.md.cuts
+zenodo_state.json
+zenodo_receipt.json

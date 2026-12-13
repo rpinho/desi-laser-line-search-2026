@@ -1,0 +1,12 @@
+{
+ "n_lines": 81,
+ "same_fiber_frac": 0.35802469135802467,
+ "same_fiber_n": 29,
+ "null_random_frac": 0.2524691358024691,
+ "null_local_frac": 0.2580246913580247,
+ "neigh_ratio_median": 0.01432824371712449,
+ "neigh_ratio_max": 1.6488095238095237,
+ "n_neigh_gt10x": 0,
+ "n_neigh_gt1x": 2,
+ "same_fiber_excl_same_target_n": 26
+}

@@ -1,0 +1,160 @@
+{
+ "pilot": {
+  "counts": {
+   "n_exp": 26,
+   "n_tgt": 103558,
+   "n_sky": 15982,
+   "n_star": 17760,
+   "n_gal": 78721,
+   "n_qso": 9058
+  },
+  "target_classes": {
+   "KNOWN_ASTRO": 18349,
+   "RECURRENT": 87,
+   "BAD_SPECTRUM": 58,
+   "INSTR_COINC": 32,
+   "BACKGROUND_FORCED": 27,
+   "BACKGROUND_MULTI": 25,
+   "UNEXPLAINED": 15,
+   "LYA_FOREST": 12
+  },
+  "sky_classes": {
+   "BACKGROUND_FORCED": 2,
+   "UNEXPLAINED": 1,
+   "INSTR_COINC": 1
+  },
+  "sky_unexplained": 1,
+  "sky_rate": [
+   6.257039169065198e-05,
+   1.5841451623257336e-06,
+   0.0003486199093316793
+  ],
+  "stellar_expected_from_sky": [
+   1.1112501564259791,
+   0.028134418082905028,
+   6.191489589730624
+  ],
+  "all_target_expected_from_sky": [
+   6.479664622700538,
+   0.16405090472012832,
+   36.10238057057004
+  ],
+  "unexplained_all_hosts": 15,
+  "unexplained_stellar_lines": 4,
+  "unexplained_stellar_targets": 4,
+  "stellar_persistence": {
+   "UNTESTED": 4
+  },
+  "stellar_final_lines": 4,
+  "stellar_final_targets": 4,
+  "lone_galaxy_qso_lines": 11,
+  "nominal_conditional_binom_tail": 0.2221666815136322
+ },
+ "scale": {
+  "counts": {
+   "n_exp": 223,
+   "n_tgt": 898275,
+   "n_sky": 143837,
+   "n_star": 219080,
+   "n_gal": 595312,
+   "n_qso": 83493
+  },
+  "target_classes": {
+   "KNOWN_ASTRO": 137993,
+   "RECURRENT": 822,
+   "UNEXPLAINED": 262,
+   "INSTR_COINC": 223,
+   "BACKGROUND_MULTI": 219,
+   "BACKGROUND_FORCED": 194,
+   "LYA_FOREST": 144,
+   "BAD_SPECTRUM": 40
+  },
+  "sky_classes": {
+   "RECURRENT": 20,
+   "UNEXPLAINED": 13,
+   "BACKGROUND_FORCED": 9
+  },
+  "sky_unexplained": 13,
+  "sky_rate": [
+   9.038008301063009e-05,
+   4.8123587748658574e-05,
+   0.000154552694495567
+  ],
+  "stellar_expected_from_sky": [
+   19.80046858596884,
+   10.54291560397612,
+   33.85940431008882
+  ],
+  "all_target_expected_from_sky": [
+   81.18616906637375,
+   43.22821578492628,
+   138.83082164800544
+  ],
+  "unexplained_all_hosts": 262,
+  "unexplained_stellar_lines": 97,
+  "unexplained_stellar_targets": 95,
+  "stellar_persistence": {
+   "UNTESTED": 80,
+   "NOT_PERSISTENT": 13,
+   "PERSISTENT": 4
+  },
+  "stellar_final_lines": 84,
+  "stellar_final_targets": 82,
+  "lone_galaxy_qso_lines": 167,
+  "nominal_conditional_binom_tail": 1.3868440153081285e-08
+ },
+ "all": {
+  "counts": {
+   "n_exp": 249,
+   "n_tgt": 1001833,
+   "n_sky": 159819,
+   "n_star": 236840,
+   "n_gal": 674033,
+   "n_qso": 92551
+  },
+  "target_classes": {
+   "KNOWN_ASTRO": 156342,
+   "RECURRENT": 909,
+   "UNEXPLAINED": 277,
+   "INSTR_COINC": 255,
+   "BACKGROUND_MULTI": 244,
+   "BACKGROUND_FORCED": 221,
+   "LYA_FOREST": 156,
+   "BAD_SPECTRUM": 98
+  },
+  "sky_classes": {
+   "RECURRENT": 20,
+   "UNEXPLAINED": 14,
+   "BACKGROUND_FORCED": 11,
+   "INSTR_COINC": 1
+  },
+  "sky_unexplained": 14,
+  "sky_rate": [
+   8.759909647789062e-05,
+   4.789124119347884e-05,
+   0.0001469763990629123
+  ],
+  "stellar_expected_from_sky": [
+   20.746970009823613,
+   11.342561564263528,
+   34.80989035406015
+  ],
+  "all_target_expected_from_sky": [
+   87.75966562173458,
+   47.97902583858649,
+   147.2458068023946
+  ],
+  "unexplained_all_hosts": 277,
+  "unexplained_stellar_lines": 101,
+  "unexplained_stellar_targets": 99,
+  "stellar_persistence": {
+   "UNTESTED": 84,
+   "NOT_PERSISTENT": 13,
+   "PERSISTENT": 4
+  },
+  "stellar_final_lines": 88,
+  "stellar_final_targets": 86,
+  "lone_galaxy_qso_lines": 178,
+  "nominal_conditional_binom_tail": 4.4740005061447e-09
+ }
+}

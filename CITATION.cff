@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Unresolved emission lines in single DESI DR1 exposures: a pre-registered search for continuous-laser lines"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+date-released: 2026-12-13
+doi: "10.5281/zenodo.25151007"
+repository-code: "https://github.com/rpinho/desi-laser-line-search-2026"
+keywords: [SETI, optical SETI, technosignatures, DESI, narrow emission lines, pre-registration, null result]
